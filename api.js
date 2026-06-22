@@ -1,10 +1,12 @@
-let mockStudentDb = [{
+let mockStudentDb = [
+    {
     id: Date.now(),
     firstName: "Aragorn", lastName: "Son of Arathorn", email: 'aragorn@lotr.com'
 }, {
     id: Date.now() + 1,
     firstName: "Frodo", lastName: "Baggins", email: 'frodo@lotr.com'
-}]
+}
+]
 
 function getStudentsAPI (){
     return mockStudentDb;
@@ -22,9 +24,9 @@ function addStudentsAPI (newStudentData){
 
 export { getStudentsAPI, addStudentsAPI }
 
-console.log("Initial DB State: ", mockStudentDb);
+// console.log("Initial DB State: ", mockStudentDb);
 
-console.log("\nReturned Saved Object: ", addStudentsAPI({ firstName: "Gandalf", 
-    lastName: "The White", email: 'youshallnotpass!@lotr.com' }));
+// console.log("\nReturned Saved Object: ", addStudentsAPI({ firstName: "Gandalf", 
+//     lastName: "The White", email: 'youshallnotpass!@lotr.com' }));
 
-console.log("\nUpdated DB State: ", mockStudentDb);
+// console.log("\nUpdated DB State: ", mockStudentDb);
